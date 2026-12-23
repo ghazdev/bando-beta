@@ -4,11 +4,19 @@ Aplicativo para trabalhar com o Claude Code e o Codex em equipe: você monta um 
 
 Aqui ficam só os instaladores. O código será aberto no lançamento.
 
-## Download em pausa
+## Instalar
 
-O Windows Defender de uma pessoa que testava apontou o instalador da versão 0.1.24 como `Trojan:Win32/Bearfoos.B!ml`. Conferimos que o arquivo publicado é o mesmo que geramos, e o Defender do nosso computador não achou nada nele. Parece um alarme falso, mas o download fica fora do ar até termos uma resposta da Microsoft.
+1. Baixe o [Bando-setup.exe](https://github.com/ghazdev/bando-beta/releases/latest/download/Bando-setup.exe). Por enquanto, só para Windows de 64 bits.
+2. Abra o arquivo. O Windows pode mostrar "O Windows protegeu o computador", porque o instalador ainda não tem certificado pago. Se você baixou por este link, clique em **Mais informações** e depois em **Executar assim mesmo**.
+3. Siga o guia que aparece na primeira vez. Você usa a sua própria conta do Claude ou do Codex, e o consumo sai do seu plano.
 
-Se o seu antivírus avisou, deixe que ele remova o arquivo. O link volta para esta página quando estiver resolvido.
+As próximas versões aparecem dentro do app, com um botão para atualizar.
+
+## Se o antivírus reclamar
+
+O Windows Defender de uma pessoa que testava apontou a versão 0.1.24 como `Trojan:Win32/Bearfoos.B!ml`. O final `!ml` indica uma suspeita automática, comum em instaladores novos e sem certificado. O Defender do nosso computador não achou nada na 0.1.24 nem na 0.1.25, e achamos que é um alarme falso, mas a Microsoft ainda não analisou o arquivo.
+
+Se acontecer com você, o mais seguro é deixar o antivírus remover e [nos avisar](https://github.com/ghazdev/bando-beta/issues/new). Baixe só por esta página. Cada versão traz o código SHA-256 do arquivo, para conferir se ele é o original.
 
 ## Antes de testar
 
