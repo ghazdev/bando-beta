@@ -14,7 +14,7 @@ As próximas versões aparecem dentro do app, com um botão para atualizar.
 
 ## Se o antivírus reclamar
 
-O Windows Defender de uma pessoa que testava apontou a versão 0.1.24 como `Trojan:Win32/Bearfoos.B!ml`. O final `!ml` indica uma suspeita automática, comum em instaladores novos e sem certificado. O Defender do nosso computador não achou nada na 0.1.24, na 0.1.25 nem na 0.1.26, e achamos que é um alarme falso, mas a Microsoft ainda não analisou o arquivo.
+O Windows Defender de uma pessoa que testava apontou a versão 0.1.24 como `Trojan:Win32/Bearfoos.B!ml`. O final `!ml` indica uma suspeita automática, comum em instaladores novos e sem certificado. O Defender do nosso computador não achou nada na 0.1.24, na 0.1.25, na 0.1.26 nem na 0.1.27, e achamos que é um alarme falso, mas a Microsoft ainda não analisou o arquivo.
 
 Se acontecer com você, o mais seguro é deixar o antivírus remover e [nos avisar](https://github.com/ghazdev/bando-beta/issues/new). Baixe só por esta página. Cada versão traz o código SHA-256 do arquivo, para conferir se ele é o original.
 
