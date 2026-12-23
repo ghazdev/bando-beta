@@ -4,13 +4,11 @@ Aplicativo para trabalhar com o Claude Code e o Codex em equipe: você monta um 
 
 Aqui ficam só os instaladores. O código será aberto no lançamento.
 
-## Instalar
+## Download em pausa
 
-1. Baixe o [Bando-setup.exe](https://github.com/ghazdev/bando-beta/releases/latest/download/Bando-setup.exe). Por enquanto, só para Windows de 64 bits.
-2. Abra o arquivo. O Windows pode mostrar "O Windows protegeu o computador", porque o instalador ainda não tem certificado pago. Se você baixou por este link, clique em **Mais informações** e depois em **Executar assim mesmo**.
-3. Siga o guia que aparece na primeira vez. Você usa a sua própria conta do Claude ou do Codex, e o consumo sai do seu plano.
+O Windows Defender de uma pessoa que testava apontou o instalador da versão 0.1.24 como `Trojan:Win32/Bearfoos.B!ml`. Conferimos que o arquivo publicado é o mesmo que geramos, e o Defender do nosso computador não achou nada nele. Parece um alarme falso, mas o download fica fora do ar até termos uma resposta da Microsoft.
 
-As próximas versões aparecem dentro do app, com um botão para atualizar.
+Se o seu antivírus avisou, deixe que ele remova o arquivo. O link volta para esta página quando estiver resolvido.
 
 ## Antes de testar
 
